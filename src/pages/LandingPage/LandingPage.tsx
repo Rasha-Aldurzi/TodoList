@@ -1,11 +1,11 @@
 import './LandingPage.css';
-import FeaturesSection from '../components/FeaturesSection/FeaturesSection';
-import HowItWorksSection from '../components/HowItWorksSection/HowItWorksSection';
-import RemindersSection from '../components/RemindersSection/RemindersSection';
-import PricingSection from '../components/PricingSection/PricingSection';
-import FAQSection from '../components/FAQSection/FAQSection';
-import CTASection from '../components/CTASection/CTASection';
-import Footer from '../components/Footer/Footer';
+import FeaturesSection from '../../components/FeaturesSection/FeaturesSection';
+import HowItWorksSection from '../../components/HowItWorksSection/HowItWorksSection';
+import RemindersSection from '../../components/RemindersSection/RemindersSection';
+import PricingSection from '../../components/PricingSection/PricingSection';
+import FAQSection from '../../components/FAQSection/FAQSection';
+import CTASection from '../../components/CTASection/CTASection';
+import Footer from '../../components/Footer/Footer';
 
 const tasks = [
   { title: 'Design homepage UI', priority: 'High', completed: false },
